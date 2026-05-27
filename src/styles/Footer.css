@@ -1,0 +1,31 @@
+.footer {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 10px;
+  text-align: center;
+  background-color: #ffe4ec;
+  border-top: 3px solid #ffc0cb;
+}
+
+.socialMedia svg {
+  color: #c2185b;
+  margin: 20px;
+  font-size: 70px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.socialMedia svg:hover {
+  color: #ff69b4;
+  transform: scale(1.1);
+}
+
+.footer p {
+  color: #7b1e57;
+  font-size: 1.1rem;
+  font-weight: 500;
+}

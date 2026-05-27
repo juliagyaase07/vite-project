@@ -1,0 +1,102 @@
+.Home {
+  width: 100%;
+  height: 90vh;
+  min-height:100vh ;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-color: #ffe4ec;
+}
+
+.headerContainer {
+  width: auto;
+  margin-left: 50px;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.headerContainer h1 {
+  justify-content: center;
+  align-items: center;
+  font-size: 90px;
+  height: 60px;
+  font-weight: 50;
+  color: #c2185b;
+}
+
+.headerContainer p {
+  margin-top: 10px;
+  padding: 0;
+  font-size: 40px;
+  font-weight: lighter;
+  color: #7b1e57;
+}
+
+.headerContainer button {
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  justify-content: center;
+  background-color: #ff69b4;
+  height: 50px;
+  width: 180px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+}
+
+.headerContainer button:hover {
+  background-color: #ff1493;
+  cursor: pointer;
+  transition: 0.3s ease-in;
+}
+
+@media only screen and (max-width: 650px) {
+  .Home {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .headerContainer {
+    margin-left: 0px;
+    border-radius: 20px;
+    padding: 20px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(255, 182, 193, 0.95);
+    color: #5a214d;
+  }
+
+  .headerContainer h1 {
+    font-size: 40px;
+    height: 30px;
+    color: #c2185b;
+  }
+
+  .headerContainer p {
+    font-size: 30px;
+    color: #7b1e57;
+    text-align: center;
+  }
+
+  .headerContainer button {
+    background-color: #fff0f5;
+    color: #c2185b;
+    margin-bottom: 30px;
+    font-weight: bold;
+  }
+
+  .headerContainer button:hover {
+    background-color: #ffd1dc;
+    color: #a31545;
+  }
+}

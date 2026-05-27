@@ -1,0 +1,58 @@
+.about {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to bottom, #ffe4f2, #fff0f7);
+  font-family: "Poppins", sans-serif;
+}
+
+.aboutTop {
+  width: 100%;
+  height: 45vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.25);
+}
+
+.aboutBottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.aboutBottom h1 {
+  font-weight: 700;
+  font-size: 72px;
+  color: #000000;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+}
+
+.aboutBottom p {
+  max-width: 900px;
+  font-size: 20px;
+  line-height: 1.8;
+  color: #000000;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(6px);
+}
+
+
+.aboutBottom h1::after {
+  content: " Book Haven";
+}
+
+.aboutBottom p:hover {
+  transform: scale(1.02);
+  transition: 0.3s ease;
+}
